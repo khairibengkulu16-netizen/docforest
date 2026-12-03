@@ -1,0 +1,6 @@
+# Jika proyek diakses lewat htdocs (http://localhost/docforest), arahkan semua ke public/
+# agar .env, storage/, dan file lain di luar public/ tidak bisa dibuka dari browser.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

@@ -1,0 +1,27 @@
+{
+ "gajah": {
+  "penulis": "Léodras",
+  "lisensi": "CC BY-SA 4.0",
+  "sumber": "https://commons.wikimedia.org/wiki/File:Elephant_Sumatra_ProfilG.jpg"
+ },
+ "harimau": {
+  "penulis": "NasserHalaweh",
+  "lisensi": "CC BY-SA 4.0",
+  "sumber": "https://commons.wikimedia.org/wiki/File:Felidae_Panthera_tigris_sumatrae_3.jpg"
+ },
+ "beruang": {
+  "penulis": "Rushen",
+  "lisensi": "CC BY-SA 2.0",
+  "sumber": "https://commons.wikimedia.org/wiki/File:Helarctos_malayanus,_Sun_bear_-_Kaeng_Krachan_National_Park_(50770053781).jpg"
+ },
+ "tapir": {
+  "penulis": "Jan Ebr",
+  "lisensi": "CC BY 4.0",
+  "sumber": "https://commons.wikimedia.org/wiki/File:Tapirus_indicus_114713925.jpg"
+ },
+ "orangutan": {
+  "penulis": "H. Zell",
+  "lisensi": "CC BY-SA 3.0",
+  "sumber": "https://commons.wikimedia.org/wiki/File:Pongo_abelii_-_Tierpark_Hagenbeck_01.jpg"
+ }
+}

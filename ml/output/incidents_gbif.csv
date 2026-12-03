@@ -1,0 +1,343 @@
+gbif_id,tanggal,species,lokasi,provinsi,kabupaten,lat,lng,jenis_konflik,tingkat_risiko,skor_risiko,jarak_permukiman_km,dataset
+5070030735,2025-02-17,gajah,"Labuhan Ratu, Lampung Timur",Lampung,Lampung Timur,-5.174999,105.668763,Perkebunan,Sangat Tinggi,79.4,2.68,iNaturalist research-grade observations
+5830761357,2025-09-22,gajah,"Namo Sialang, Langkat",Sumatera Utara,Langkat,3.733828,98.148377,Perkebunan,Tinggi,50.8,3.86,iNaturalist research-grade observations
+6870269657,2024-06-27,gajah,"Raja Basa Lama Dua, Lampung Timur",Lampung,Lampung Timur,-5.097688,105.688068,Perkebunan,Tinggi,71.1,1.8,iNaturalist research-grade observations
+6235339761,2024-10-10,gajah,"Teluk Kenidai, Kampar",Riau,Kampar,0.372154,101.413311,Perkebunan,Tinggi,57.6,2.35,iNaturalist research-grade observations
+5006818146,2024-12-12,gajah,"Sungai Selodang, Siak",Riau,Siak,0.818334,101.73723,Perkebunan,Tinggi,70.3,2.01,iNaturalist research-grade observations
+4407227606,2023-04-05,gajah,"Kutelengatsepakat, Gayo Lues",Aceh,Gayo Lues,3.763577,97.627409,Hutan,Tinggi,55.2,1.61,iNaturalist research-grade observations
+4853049333,2023-10-12,gajah,"Raja Basa Lama, Lampung Timur",Lampung,Lampung Timur,-5.100632,105.644598,Perkebunan,Sangat Tinggi,85.6,1.78,iNaturalist research-grade observations
+5007197269,2022-08-28,gajah,"Buluh Cina, Kampar",Riau,Kampar,0.379384,101.531916,Permukiman,Tinggi,58.9,0.5,iNaturalist research-grade observations
+6147586559,2022-11-12,gajah,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.515058,98.170601,Permukiman,Tinggi,61.7,1.0,iNaturalist research-grade observations
+4524930380,2019-08-28,gajah,"Sukaraja, Pesisir Barat",Lampung,Pesisir Barat,-5.502974,104.493645,Hutan,Tinggi,58.2,1.95,iNaturalist research-grade observations
+4525041368,2019-08-29,gajah,"Kunyayan, Tanggamus",Lampung,Tanggamus,-5.42564,104.498508,Permukiman,Sangat Tinggi,83.6,0.6,iNaturalist research-grade observations
+4524902347,2019-09-05,gajah,"Braja Sakti, Lampung Timur",Lampung,Lampung Timur,-5.173626,105.768023,Permukiman,Sangat Tinggi,76.9,0.66,iNaturalist research-grade observations
+4524920361,2019-09-05,gajah,"Jepara, Lampung Timur",Lampung,Lampung Timur,-5.191567,105.738691,Perkebunan,Sangat Tinggi,76.9,1.84,iNaturalist research-grade observations
+2901543266,2017-07-12,gajah,"Pakuan Aji, Lampung Timur",Lampung,Lampung Timur,-5.161968,105.624325,Permukiman,Sangat Tinggi,83.9,1.17,iNaturalist research-grade observations
+3059004825,2016-05-13,gajah,"Minas Timur, Kota Pekanbaru",Riau,Kota Pekanbaru,0.652752,101.469943,Perkebunan,Sedang,44.2,4.8,iNaturalist research-grade observations
+2596298188,2014-03-20,gajah,"Blangdalam, Pidie",Aceh,Pidie,4.859395,96.117389,Permukiman,Tinggi,74.3,1.46,iNaturalist research-grade observations
+3990778670,2014-06-09,gajah,"Sumur Jaya, Pesisir Barat",Lampung,Pesisir Barat,-5.256314,104.114946,Hutan,Sedang,48.9,2.74,
+3990783395,2014-06-09,gajah,"Marang, Pesisir Barat",Lampung,Pesisir Barat,-5.386,104.10102,Hutan,Tinggi,59.8,4.6,
+3990783396,2014-06-09,gajah,"Negera Ratu Tenumbang, Pesisir Barat",Lampung,Pesisir Barat,-5.21046,104.04393,Permukiman,Tinggi,68.9,0.83,
+4937106802,2012-11-11,gajah,"Negara Kemakmuran, Lampung Utara",Lampung,Lampung Utara,-4.754788,104.656938,Permukiman,Tinggi,71.2,0.98,iNaturalist research-grade observations
+3881761768,2004-01-25,gajah,"Labuhan Ratu Delapan, Lampung Timur",Lampung,Lampung Timur,-5.090027,105.644667,Perkebunan,Tinggi,68.5,1.81,iNaturalist research-grade observations
+6484342333,2020-12-20,harimau,"Salareh Aia, Pasaman",Sumatera Barat,Pasaman,-0.082278,100.098278,Perkebunan,Tinggi,55.4,4.15,
+4524887383,2019-09-04,harimau,"Braja Indah, Lampung Timur",Lampung,Lampung Timur,-5.140584,105.78062,Perkebunan,Sangat Tinggi,76.1,2.61,iNaturalist research-grade observations
+4524898391,2019-09-05,harimau,"Pasar Sukadana, Lampung Timur",Lampung,Lampung Timur,-5.06123,105.601458,Perkebunan,Tinggi,71.8,1.55,iNaturalist research-grade observations
+4524901383,2019-09-05,harimau,"Braja Sakti, Lampung Timur",Lampung,Lampung Timur,-5.175478,105.755053,Permukiman,Sangat Tinggi,76.1,1.01,iNaturalist research-grade observations
+4524920362,2019-09-05,harimau,"Labuhan Ratu Satu, Lampung Timur",Lampung,Lampung Timur,-5.169528,105.733788,Permukiman,Sangat Tinggi,76.1,0.98,iNaturalist research-grade observations
+4524955380,2019-09-05,harimau,"Labuhan Ratu Sembilan, Lampung Timur",Lampung,Lampung Timur,-5.050343,105.650714,Perkebunan,Tinggi,71.8,2.53,iNaturalist research-grade observations
+4525033336,2019-09-04,harimau,"Sukadana, Lampung Timur",Lampung,Lampung Timur,-5.123465,105.606649,Perkebunan,Sangat Tinggi,85.0,1.72,iNaturalist research-grade observations
+4525037406,2019-09-05,harimau,"Labuhan Ratu Dua, Lampung Timur",Lampung,Lampung Timur,-5.192918,105.654656,Perkebunan,Sangat Tinggi,85.0,1.92,iNaturalist research-grade observations
+4525050353,2019-09-05,harimau,"Braja Indah, Lampung Timur",Lampung,Lampung Timur,-5.161783,105.768112,Permukiman,Sangat Tinggi,76.1,0.83,iNaturalist research-grade observations
+1668798002,2017-04-14,harimau,"Rantau Jaya Udik Ii, Lampung Timur",Lampung,Lampung Timur,-5.029174,105.636864,Permukiman,Tinggi,66.3,0.64,iNaturalist research-grade observations
+3990783609,2015-09-12,harimau,"Lebong Tandai, Bengkulu Utara",Bengkulu,Bengkulu Utara,-3.024615,101.950937,Hutan,Sedang,49.7,2.26,
+3990783566,2014-03-06,harimau,"Lubuk Besar, Solok Selatan",Sumatera Barat,Solok Selatan,-1.49227,101.54705,Perkebunan,Sedang,37.6,4.29,
+3990778638,2014-06-09,harimau,"Sumur Jaya, Pesisir Barat",Lampung,Pesisir Barat,-5.256314,104.114946,Hutan,Sedang,48.8,2.74,
+3990783559,2014-06-09,harimau,"Negera Ratu Tenumbang, Pesisir Barat",Lampung,Pesisir Barat,-5.21046,104.04393,Permukiman,Tinggi,69.5,0.83,
+3990783564,2014-06-09,harimau,"Marang, Pesisir Barat",Lampung,Pesisir Barat,-5.386,104.10102,Hutan,Tinggi,58.2,4.6,
+3990783607,2014-06-11,harimau,"Batang Kibul, Merangin",Jambi,Merangin,-1.870837,101.887209,Perkebunan,Sedang,36.4,4.99,
+3990783535,2005-01-12,harimau,"Taratak, Pesisir Selatan",Sumatera Barat,Pesisir Selatan,-1.043164,100.540062,Perkebunan,Sedang,46.7,4.08,
+3990783539,2005-04-05,harimau,"Bahar Mulya, Muaro Jambi",Jambi,Muaro Jambi,-1.91525,103.346343,Permukiman,Tinggi,68.1,0.69,
+6147356460,2026-01-17,beruang,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.506406,98.154683,Permukiman,Tinggi,66.4,1.36,iNaturalist research-grade observations
+6188400506,2026-03-09,beruang,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.421868,98.157353,Permukiman,Tinggi,59.0,1.32,iNaturalist research-grade observations
+5935307919,2025-12-09,beruang,"Sungai Baung, Musi Rawas Utara",Sumatera Selatan,Musi Rawas Utara,-2.632121,102.735161,Permukiman,Tinggi,58.2,0.65,iNaturalist research-grade observations
+4872473470,2024-05-18,beruang,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.554337,98.120991,Permukiman,Tinggi,61.6,0.98,iNaturalist research-grade observations
+6471350747,2021-01-02,beruang,"Nagari Malampah, Pasaman",Sumatera Barat,Pasaman,0.041739,100.105647,Perkebunan,Tinggi,54.9,3.43,
+2603440180,2018-06-22,beruang,"Hutabarus Susupan, Padang Lawas Utara",Sumatera Utara,Padang Lawas Utara,1.923542,99.53279,Perkebunan,Tinggi,65.3,3.18,iNaturalist research-grade observations
+4006587576,2016-12-27,beruang,"Seuneubokkeuranji, Aceh Selatan",Aceh,Aceh Selatan,3.007934,97.489557,Hutan,Sedang,47.2,3.04,iNaturalist research-grade observations
+3990783234,2015-09-12,beruang,"Lebong Tandai, Bengkulu Utara",Bengkulu,Bengkulu Utara,-3.024615,101.950937,Hutan,Sedang,49.1,2.26,
+3990783479,2014-03-06,beruang,"Lubuk Besar, Solok Selatan",Sumatera Barat,Solok Selatan,-1.49227,101.54705,Perkebunan,Sedang,39.9,4.29,
+3990778632,2014-06-09,beruang,"Sumur Jaya, Pesisir Barat",Lampung,Pesisir Barat,-5.256314,104.114946,Hutan,Sedang,47.4,2.74,
+3990778705,2014-06-09,beruang,"Sukarame, Pesisir Barat",Lampung,Pesisir Barat,-5.25045,104.03803,Hutan,Tinggi,68.4,2.15,
+3990779111,2014-06-09,beruang,"Marang, Pesisir Barat",Lampung,Pesisir Barat,-5.40211,104.21874,Perkebunan,Tinggi,71.8,3.32,
+3990783232,2014-06-11,beruang,"Batang Kibul, Merangin",Jambi,Merangin,-1.870837,101.887209,Perkebunan,Sedang,37.1,4.99,
+3990783469,2014-06-09,beruang,"Negera Ratu Tenumbang, Pesisir Barat",Lampung,Pesisir Barat,-5.21046,104.04393,Permukiman,Tinggi,68.4,0.83,
+3990783475,2014-06-09,beruang,"Marang, Pesisir Barat",Lampung,Pesisir Barat,-5.386,104.10102,Hutan,Tinggi,56.5,4.6,
+3990778457,2014-07-09,beruang,"Tanjung Setia, Pesisir Barat",Lampung,Pesisir Barat,-5.33568,104.09882,Permukiman,Tinggi,63.5,0.91,
+4405037196,2014-09-24,beruang,"Bina Karya Buana, Lampung Timur",Lampung,Lampung Timur,-4.802152,105.610894,Hutan,Tinggi,51.5,3.15,iNaturalist research-grade observations
+3990783431,2005-01-12,beruang,"Taratak, Pesisir Selatan",Sumatera Barat,Pesisir Selatan,-1.043164,100.540062,Perkebunan,Sedang,46.3,4.08,
+3990783433,2005-04-05,beruang,"Bahar Mulya, Muaro Jambi",Jambi,Muaro Jambi,-1.91525,103.346343,Permukiman,Tinggi,62.8,0.69,
+3990783435,2005-04-05,beruang,"Bahar Mulya, Muaro Jambi",Jambi,Muaro Jambi,-1.91525,103.346343,Permukiman,Tinggi,62.8,0.69,
+5935734457,2025-12-12,tapir,"Simpang Raya, Kuantan Singingi",Riau,Kuantan Singingi,-0.268073,101.379508,Perkebunan,Tinggi,56.6,2.57,iNaturalist research-grade observations
+6484326323,2021-01-02,tapir,"Nagari Malampah, Pasaman",Sumatera Barat,Pasaman,0.041739,100.105647,Perkebunan,Tinggi,59.8,3.43,
+4525041374,2019-09-05,tapir,"Sukadana, Lampung Timur",Lampung,Lampung Timur,-5.093117,105.607919,Perkebunan,Tinggi,72.1,1.64,iNaturalist research-grade observations
+6252993328,2019-12-31,tapir,"Negera Ratu Tenumbang, Pesisir Barat",Lampung,Pesisir Barat,-5.183085,104.029591,Hutan,Tinggi,56.5,3.89,iNaturalist research-grade observations
+2005404051,2017-04-14,tapir,"Pasar Sukadana, Lampung Timur",Lampung,Lampung Timur,-5.042286,105.601786,Permukiman,Tinggi,69.1,0.76,iNaturalist research-grade observations
+4414431654,2017-10-29,tapir,"Kemang, Pelalawan",Riau,Pelalawan,0.304494,101.864194,Perkebunan,Tinggi,66.8,4.14,iNaturalist research-grade observations
+3743006592,2015-02-05,tapir,"Bayur Tengah, Ogan Komering Ulu Selatan",Sumatera Selatan,Ogan Komering Ulu Selatan,-4.380879,103.742563,Perkebunan,Tinggi,67.4,1.99,iNaturalist research-grade observations
+3990779291,2015-09-12,tapir,"Lebong Tandai, Bengkulu Utara",Bengkulu,Bengkulu Utara,-3.024615,101.950937,Hutan,Tinggi,50.1,2.26,
+3990778620,2014-06-09,tapir,"Sumur Jaya, Pesisir Barat",Lampung,Pesisir Barat,-5.256314,104.114946,Hutan,Sedang,49.4,2.74,
+3990779110,2014-06-09,tapir,"Marang, Pesisir Barat",Lampung,Pesisir Barat,-5.40211,104.21874,Perkebunan,Tinggi,74.1,3.32,
+3990779138,2014-06-09,tapir,"Muara Tembulih, Pesisir Barat",Lampung,Pesisir Barat,-5.42165,104.25539,Perkebunan,Tinggi,74.1,2.79,
+3990779262,2014-06-09,tapir,"Negera Ratu Tenumbang, Pesisir Barat",Lampung,Pesisir Barat,-5.21046,104.04393,Permukiman,Tinggi,71.4,0.83,
+3990779263,2014-06-09,tapir,"Marang, Pesisir Barat",Lampung,Pesisir Barat,-5.386,104.10102,Hutan,Tinggi,58.3,4.6,
+3990779289,2014-06-11,tapir,"Batang Kibul, Merangin",Jambi,Merangin,-1.870837,101.887209,Perkebunan,Sedang,37.6,4.99,
+3990779250,2005-01-12,tapir,"Taratak, Pesisir Selatan",Sumatera Barat,Pesisir Selatan,-1.043164,100.540062,Perkebunan,Sedang,49.2,4.08,
+3990779249,2005-04-05,tapir,"Bahar Mulya, Muaro Jambi",Jambi,Muaro Jambi,-1.91525,103.346343,Permukiman,Tinggi,65.6,0.69,
+5938637323,2026-01-03,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.417848,98.129804,Perkebunan,Tinggi,66.2,4.41,iNaturalist research-grade observations
+6130104273,2026-01-10,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.663501,97.622496,Hutan,Tinggi,71.5,4.43,iNaturalist research-grade observations
+6133302643,2026-01-18,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.50905,98.105574,Perkebunan,Tinggi,72.8,4.45,iNaturalist research-grade observations
+6133410962,2026-01-03,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.550483,98.103009,Perkebunan,Tinggi,72.8,2.7,iNaturalist research-grade observations
+6422494366,2026-01-04,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.450703,98.170389,Perkebunan,Tinggi,66.2,3.1,iNaturalist research-grade observations
+6163242142,2026-02-15,orangutan,"Benerberpapah, Aceh Tenggara",Aceh,Aceh Tenggara,3.642295,97.735042,Perkebunan,Tinggi,69.7,2.73,iNaturalist research-grade observations
+6185968834,2026-02-07,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.415564,98.156265,Perkebunan,Tinggi,64.5,1.6,iNaturalist research-grade observations
+6178685426,2026-03-06,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.588851,98.186472,Perkebunan,Tinggi,72.1,1.73,iNaturalist research-grade observations
+6179351059,2026-03-06,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.508414,98.138992,Perkebunan,Tinggi,72.1,3.11,iNaturalist research-grade observations
+6184781851,2026-03-23,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.442838,98.168461,Perkebunan,Tinggi,66.6,2.33,iNaturalist research-grade observations
+6273342965,2026-04-07,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.492638,98.135743,Perkebunan,Tinggi,63.1,3.8,iNaturalist research-grade observations
+6273953505,2026-04-05,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.516878,98.10306,Perkebunan,Tinggi,60.1,4.12,iNaturalist research-grade observations
+6869035164,2026-04-28,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.593103,98.13917,Perkebunan,Tinggi,60.1,2.59,iNaturalist research-grade observations
+6274048911,2026-05-09,orangutan,"Singahmulo, Gayo Lues",Aceh,Gayo Lues,3.763675,97.602078,Permukiman,Tinggi,64.3,1.12,iNaturalist research-grade observations
+6274080729,2026-05-09,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.513658,98.10062,Perkebunan,Tinggi,70.9,4.54,iNaturalist research-grade observations
+6353299608,2026-05-31,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.52132,98.1789,Permukiman,Tinggi,70.9,0.36,iNaturalist research-grade observations
+6399998674,2026-05-01,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.512429,98.150753,Perkebunan,Tinggi,70.9,1.9,iNaturalist research-grade observations
+6499578469,2026-05-07,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.497151,98.127568,Perkebunan,Tinggi,65.7,4.5,iNaturalist research-grade observations
+6430793598,2026-07-04,orangutan,"Empus, Langkat",Sumatera Utara,Langkat,3.484606,98.19707,Perkebunan,Tinggi,65.7,1.89,iNaturalist research-grade observations
+6431514793,2026-07-06,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.429089,98.187815,Permukiman,Tinggi,65.7,0.87,iNaturalist research-grade observations
+6451739693,2026-07-16,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.571642,98.137748,Perkebunan,Tinggi,62.7,1.84,iNaturalist research-grade observations
+6451905496,2026-07-14,orangutan,"Kutesukarimbun, Aceh Tenggara",Aceh,Aceh Tenggara,3.685324,97.6965,Hutan,Tinggi,70.5,4.0,iNaturalist research-grade observations
+6452555771,2026-07-07,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.47599,98.174301,Permukiman,Tinggi,65.7,0.74,iNaturalist research-grade observations
+6470223746,2026-07-18,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.529483,98.17976,Permukiman,Tinggi,62.7,1.26,iNaturalist research-grade observations
+6519462129,2026-07-29,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.568304,98.104371,Perkebunan,Tinggi,62.7,3.39,iNaturalist research-grade observations
+6520573485,2026-07-30,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.586462,98.103794,Perkebunan,Tinggi,62.7,4.98,iNaturalist research-grade observations
+6551284251,2026-07-15,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.538148,98.120007,Permukiman,Tinggi,62.7,1.35,iNaturalist research-grade observations
+6552244898,2026-07-21,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.466101,98.173439,Permukiman,Tinggi,65.7,1.45,iNaturalist research-grade observations
+6567248779,2026-07-15,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.484259,98.177371,Permukiman,Tinggi,65.7,0.9,iNaturalist research-grade observations
+6870155455,2026-08-18,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.500745,98.167862,Permukiman,Tinggi,70.7,0.68,iNaturalist research-grade observations
+6871718502,2026-08-30,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.426119,98.147971,Perkebunan,Tinggi,65.1,2.41,iNaturalist research-grade observations
+6551686552,2026-09-04,orangutan,"Samperaya, Langkat",Sumatera Utara,Langkat,3.542268,98.151906,Perkebunan,Tinggi,61.1,1.99,iNaturalist research-grade observations
+6552353685,2026-09-18,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.47577,98.197274,Perkebunan,Tinggi,63.9,1.83,iNaturalist research-grade observations
+6578910720,2026-09-10,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.568156,98.150839,Permukiman,Tinggi,61.1,0.83,iNaturalist research-grade observations
+6579563582,2026-09-10,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.460746,98.151918,Perkebunan,Tinggi,63.9,3.69,iNaturalist research-grade observations
+6869103392,2026-10-18,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.574037,98.09809,Hutan,Sedang,37.5,4.33,iNaturalist research-grade observations
+6869118029,2026-10-17,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.52161,98.162496,Perkebunan,Tinggi,70.4,1.71,iNaturalist research-grade observations
+6869366183,2026-10-18,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.521308,98.143744,Perkebunan,Tinggi,70.4,2.1,iNaturalist research-grade observations
+6869907002,2026-10-18,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.488314,98.152613,Perkebunan,Tinggi,63.7,2.59,iNaturalist research-grade observations
+6870428157,2026-10-18,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.554783,98.16782,Perkebunan,Tinggi,70.4,2.58,iNaturalist research-grade observations
+6870818677,2026-10-18,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.426832,98.130574,Perkebunan,Tinggi,63.7,4.34,iNaturalist research-grade observations
+6871259421,2026-10-17,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.413453,98.147309,Perkebunan,Tinggi,63.7,2.61,iNaturalist research-grade observations
+6871400099,2026-10-25,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.477243,98.170912,Permukiman,Tinggi,63.7,1.11,iNaturalist research-grade observations
+6871435702,2026-10-18,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.582184,98.125408,Perkebunan,Tinggi,70.4,3.27,iNaturalist research-grade observations
+5006703200,2025-01-07,orangutan,"Kutejatisara, Aceh Tenggara",Aceh,Aceh Tenggara,3.670986,97.721926,Perkebunan,Tinggi,67.6,4.29,iNaturalist research-grade observations
+5007570771,2025-01-05,orangutan,"Simpur Jaya, Aceh Tenggara",Aceh,Aceh Tenggara,3.695574,97.630975,Hutan,Tinggi,71.5,1.55,iNaturalist research-grade observations
+5007624968,2025-01-02,orangutan,"Kayumentangur, Aceh Tenggara",Aceh,Aceh Tenggara,3.607379,97.783556,Perkebunan,Tinggi,67.6,4.41,iNaturalist research-grade observations
+5062973797,2025-01-12,orangutan,"Kutejatisara, Aceh Tenggara",Aceh,Aceh Tenggara,3.655162,97.706394,Perkebunan,Tinggi,67.6,1.89,iNaturalist research-grade observations
+5063032172,2025-01-17,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.53862,98.141225,Permukiman,Tinggi,72.8,0.83,iNaturalist research-grade observations
+5063036081,2025-01-17,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.66424,97.634854,Hutan,Tinggi,71.5,3.17,iNaturalist research-grade observations
+5063169983,2025-01-19,orangutan,"Katimaju, Aceh Tenggara",Aceh,Aceh Tenggara,3.63903,97.757147,Perkebunan,Tinggi,67.6,4.12,iNaturalist research-grade observations
+5063461187,2025-01-27,orangutan,"Marpungepintugayo, Gayo Lues",Aceh,Gayo Lues,3.737767,97.633614,Hutan,Tinggi,63.4,1.79,iNaturalist research-grade observations
+5063470056,2025-01-27,orangutan,"Lawepenanggalan, Aceh Tenggara",Aceh,Aceh Tenggara,3.634383,97.718583,Permukiman,Tinggi,67.6,0.97,iNaturalist research-grade observations
+5063813779,2025-01-26,orangutan,"Kwalamusam, Langkat",Sumatera Utara,Langkat,3.698712,98.197564,Perkebunan,Tinggi,69.5,2.06,iNaturalist research-grade observations
+5292513399,2025-01-26,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.581218,98.186367,Permukiman,Tinggi,72.8,1.12,iNaturalist research-grade observations
+5063680150,2025-02-03,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.692989,97.690924,Hutan,Tinggi,72.4,3.86,iNaturalist research-grade observations
+5063731246,2025-02-03,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.658413,97.636389,Hutan,Tinggi,72.4,3.43,iNaturalist research-grade observations
+5069906143,2025-02-03,orangutan,"Kutejatisara, Aceh Tenggara",Aceh,Aceh Tenggara,3.674479,97.722993,Perkebunan,Tinggi,69.7,4.68,iNaturalist research-grade observations
+6159224112,2025-02-08,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.437697,98.133429,Perkebunan,Tinggi,64.5,4.36,iNaturalist research-grade observations
+5108216835,2025-03-04,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.526814,98.144719,Perkebunan,Tinggi,72.1,1.69,iNaturalist research-grade observations
+5108424674,2025-03-05,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.513013,98.129592,Perkebunan,Tinggi,72.1,2.75,iNaturalist research-grade observations
+5133362708,2025-03-03,orangutan,"Serpang, Karo",Sumatera Utara,Karo,3.236681,98.06649,Perkebunan,Sangat Tinggi,82.5,1.78,iNaturalist research-grade observations
+5920222356,2025-03-31,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.443938,98.193344,Perkebunan,Tinggi,66.6,2.51,iNaturalist research-grade observations
+6130199713,2025-03-04,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.457171,98.173808,Perkebunan,Tinggi,66.6,2.32,iNaturalist research-grade observations
+5141083402,2025-04-09,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.512472,98.096477,Hutan,Sedang,43.6,5.0,iNaturalist research-grade observations
+5167715322,2025-04-30,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.423895,98.145908,Perkebunan,Tinggi,63.1,2.61,iNaturalist research-grade observations
+5292941633,2025-04-11,orangutan,"Simpur Jaya, Gayo Lues",Aceh,Gayo Lues,3.727161,97.666049,Hutan,Tinggi,63.4,3.9,iNaturalist research-grade observations
+6195524677,2025-04-18,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.587708,98.196381,Perkebunan,Tinggi,60.1,2.27,iNaturalist research-grade observations
+6234241747,2025-04-14,orangutan,"Marpungepintugayo, Gayo Lues",Aceh,Gayo Lues,3.72018,97.614028,Permukiman,Tinggi,63.4,1.14,iNaturalist research-grade observations
+5153090278,2025-05-02,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.589844,98.113629,Perkebunan,Tinggi,70.9,4.77,iNaturalist research-grade observations
+5154699742,2025-05-12,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.574943,98.170295,Permukiman,Tinggi,70.9,0.77,iNaturalist research-grade observations
+5166964055,2025-05-21,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.532275,98.12965,Permukiman,Tinggi,70.9,0.75,iNaturalist research-grade observations
+5760366402,2025-05-28,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.523381,98.188309,Permukiman,Tinggi,70.9,1.17,iNaturalist research-grade observations
+5760864596,2025-05-28,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.59726,98.161524,Perkebunan,Tinggi,70.9,2.15,iNaturalist research-grade observations
+5206162617,2025-06-21,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.510599,98.129065,Perkebunan,Tinggi,69.1,3.02,iNaturalist research-grade observations
+5231073285,2025-06-27,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.420076,98.152615,Perkebunan,Tinggi,64.7,1.86,iNaturalist research-grade observations
+5231784278,2025-06-26,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.497818,98.129287,Perkebunan,Tinggi,64.7,4.3,iNaturalist research-grade observations
+5238185031,2025-06-28,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.41362,98.169622,Permukiman,Tinggi,64.7,0.91,iNaturalist research-grade observations
+5216237161,2025-07-07,orangutan,"Rih Sogong, Langkat",Sumatera Utara,Langkat,3.425318,98.196133,Permukiman,Tinggi,65.7,0.98,iNaturalist research-grade observations
+5827945661,2025-08-28,orangutan,"Ketambe, Gayo Lues",Aceh,Gayo Lues,3.702856,97.676446,Hutan,Tinggi,63.9,3.23,iNaturalist research-grade observations
+5908680823,2025-09-14,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.438004,98.152648,Perkebunan,Tinggi,63.9,2.57,iNaturalist research-grade observations
+5908772715,2025-09-14,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.578366,98.109731,Perkebunan,Tinggi,61.1,3.88,iNaturalist research-grade observations
+5935950900,2025-09-14,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.494105,98.131202,Perkebunan,Tinggi,63.9,4.21,iNaturalist research-grade observations
+6131172777,2025-09-07,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.587341,98.191782,Perkebunan,Tinggi,61.1,1.96,iNaturalist research-grade observations
+5908941409,2025-11-28,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.583997,98.177315,Permukiman,Tinggi,69.7,0.57,iNaturalist research-grade observations
+5938101201,2025-12-30,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.404078,98.13484,Perkebunan,Tinggi,64.1,4.3,iNaturalist research-grade observations
+4528247524,2024-01-29,orangutan,"Simpur Jaya, Aceh Tenggara",Aceh,Aceh Tenggara,3.687615,97.638262,Hutan,Tinggi,71.5,2.32,iNaturalist research-grade observations
+4980232089,2024-03-18,orangutan,"Katimaju, Aceh Tenggara",Aceh,Aceh Tenggara,3.624748,97.73386,Permukiman,Tinggi,69.9,1.25,iNaturalist research-grade observations
+4980374263,2024-03-18,orangutan,"Darulmakmur, Aceh Tenggara",Aceh,Aceh Tenggara,3.609461,97.693898,Hutan,Tinggi,70.7,2.56,iNaturalist research-grade observations
+4855124598,2024-04-07,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.558647,98.181577,Permukiman,Tinggi,60.1,1.43,iNaturalist research-grade observations
+4855156569,2024-04-07,orangutan,"Perkebunan Bungara, Langkat",Sumatera Utara,Langkat,3.527825,98.188115,Permukiman,Tinggi,60.1,0.81,iNaturalist research-grade observations
+4855366133,2024-04-07,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.583267,98.180442,Permukiman,Tinggi,60.1,0.87,iNaturalist research-grade observations
+4867810551,2024-05-20,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.504098,98.138637,Perkebunan,Tinggi,70.9,3.16,iNaturalist research-grade observations
+4875299241,2024-05-20,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.520087,98.169873,Permukiman,Tinggi,70.9,1.06,iNaturalist research-grade observations
+4875454822,2024-05-28,orangutan,"Sukarakyat, Langkat",Sumatera Utara,Langkat,3.550532,98.197482,Permukiman,Tinggi,70.9,1.47,iNaturalist research-grade observations
+6518388737,2024-05-11,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.491532,98.134037,Perkebunan,Tinggi,65.7,4.03,iNaturalist research-grade observations
+4901421784,2024-06-02,orangutan,"Rih Sogong, Langkat",Sumatera Utara,Langkat,3.423406,98.199436,Permukiman,Tinggi,64.7,0.56,iNaturalist research-grade observations
+6236000006,2024-06-16,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.506547,98.144006,Perkebunan,Tinggi,69.1,2.55,iNaturalist research-grade observations
+6236485788,2024-06-16,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.57839,98.106412,Perkebunan,Tinggi,69.1,4.07,iNaturalist research-grade observations
+4908108082,2024-07-04,orangutan,"Kutelaweaunan, Aceh Tenggara",Aceh,Aceh Tenggara,3.649555,97.677817,Permukiman,Tinggi,70.5,0.3,iNaturalist research-grade observations
+4908469379,2024-07-05,orangutan,"Simpur Jaya, Gayo Lues",Aceh,Gayo Lues,3.701529,97.647421,Permukiman,Tinggi,64.1,1.46,iNaturalist research-grade observations
+4909175416,2024-07-17,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.526043,98.162811,Perkebunan,Tinggi,62.7,2.03,iNaturalist research-grade observations
+4921462336,2024-07-19,orangutan,"Kuterumahbundar, Gayo Lues",Aceh,Gayo Lues,3.730367,97.642401,Hutan,Tinggi,64.1,2.05,iNaturalist research-grade observations
+4921738767,2024-07-20,orangutan,"Ketambe, Gayo Lues",Aceh,Gayo Lues,3.718656,97.681528,Hutan,Tinggi,64.1,5.0,iNaturalist research-grade observations
+4921864156,2024-07-19,orangutan,"Kutesukarimbun, Aceh Tenggara",Aceh,Aceh Tenggara,3.681947,97.686572,Hutan,Tinggi,70.5,3.05,iNaturalist research-grade observations
+4921876879,2024-07-21,orangutan,"Kutelengatsepakat, Gayo Lues",Aceh,Gayo Lues,3.752138,97.624575,Permukiman,Tinggi,64.1,0.95,iNaturalist research-grade observations
+4921909941,2024-07-21,orangutan,"Darulmakmur, Aceh Tenggara",Aceh,Aceh Tenggara,3.605689,97.687639,Hutan,Tinggi,70.5,3.35,iNaturalist research-grade observations
+4950412432,2024-07-29,orangutan,"Ketambe, Gayo Lues",Aceh,Gayo Lues,3.714793,97.676917,Hutan,Tinggi,64.1,4.38,iNaturalist research-grade observations
+6413247702,2024-07-21,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.52395,98.123759,Perkebunan,Tinggi,62.7,1.87,iNaturalist research-grade observations
+6413557330,2024-07-21,orangutan,"Empus, Langkat",Sumatera Utara,Langkat,3.507046,98.197511,Permukiman,Tinggi,62.7,1.02,iNaturalist research-grade observations
+4936859229,2024-08-07,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.511938,98.119771,Perkebunan,Tinggi,70.7,3.23,iNaturalist research-grade observations
+6251618772,2024-08-03,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.555791,98.109634,Perkebunan,Tinggi,70.7,2.13,iNaturalist research-grade observations
+4952389347,2024-09-21,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.575301,98.109342,Perkebunan,Tinggi,61.1,3.61,iNaturalist research-grade observations
+6451908682,2024-09-30,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.517773,98.18074,Permukiman,Tinggi,61.1,0.17,iNaturalist research-grade observations
+5006787581,2024-12-30,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.672654,97.637904,Hutan,Tinggi,69.7,2.46,iNaturalist research-grade observations
+5007707443,2024-12-24,orangutan,"Marpungepintugayo, Gayo Lues",Aceh,Gayo Lues,3.73369,97.628953,Permukiman,Tinggi,53.8,1.1,iNaturalist research-grade observations
+5167001894,2024-12-25,orangutan,"Kutelengatsepakat, Gayo Lues",Aceh,Gayo Lues,3.761871,97.622306,Permukiman,Tinggi,53.8,1.07,iNaturalist research-grade observations
+5897112604,2024-12-04,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.559112,98.147935,Perkebunan,Tinggi,69.8,1.88,iNaturalist research-grade observations
+4138010586,2023-02-04,orangutan,"Singahmulo, Gayo Lues",Aceh,Gayo Lues,3.754743,97.6014,Permukiman,Tinggi,55.2,0.83,iNaturalist research-grade observations
+4597431091,2023-02-08,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.54303,98.089214,Hutan,Sedang,44.1,4.26,iNaturalist research-grade observations
+5760071497,2023-02-14,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.567515,98.187057,Permukiman,Tinggi,71.5,0.53,iNaturalist research-grade observations
+4062850709,2023-03-02,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.579428,98.096038,Hutan,Sedang,44.9,4.9,iNaturalist research-grade observations
+4121373149,2023-04-12,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.568537,98.196476,Permukiman,Tinggi,60.1,1.41,iNaturalist research-grade observations
+4138472359,2023-04-09,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.666434,97.634847,Hutan,Tinggi,69.5,3.05,iNaturalist research-grade observations
+4162011086,2023-06-26,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.688903,97.688935,Hutan,Tinggi,72.8,3.5,iNaturalist research-grade observations
+4162151047,2023-06-28,orangutan,"Lawemengkudu, Aceh Tenggara",Aceh,Aceh Tenggara,3.613311,97.73254,Permukiman,Tinggi,69.5,0.27,iNaturalist research-grade observations
+4535951354,2023-06-01,orangutan,"Katimaju, Aceh Tenggara",Aceh,Aceh Tenggara,3.624365,97.741974,Perkebunan,Tinggi,69.5,1.78,iNaturalist research-grade observations
+4162064951,2023-07-02,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.599994,98.182926,Perkebunan,Tinggi,62.7,2.34,iNaturalist research-grade observations
+4165646905,2023-07-03,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.461526,98.182746,Perkebunan,Tinggi,65.7,1.71,iNaturalist research-grade observations
+4171436719,2023-07-16,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.595474,98.183589,Perkebunan,Tinggi,62.7,1.96,iNaturalist research-grade observations
+4171450402,2023-07-16,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.459372,98.180963,Perkebunan,Tinggi,65.7,1.94,iNaturalist research-grade observations
+4171479976,2023-07-16,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.52685,98.139367,Permukiman,Tinggi,62.7,1.33,iNaturalist research-grade observations
+4171526917,2023-07-16,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.414561,98.188756,Permukiman,Tinggi,65.7,1.41,iNaturalist research-grade observations
+4519065218,2023-07-30,orangutan,"Rih Sogong, Langkat",Sumatera Utara,Langkat,3.437281,98.199852,Perkebunan,Tinggi,65.7,1.98,iNaturalist research-grade observations
+4506329511,2023-09-18,orangutan,"Perkebunan Bungara, Langkat",Sumatera Utara,Langkat,3.532112,98.186116,Permukiman,Tinggi,61.1,0.72,iNaturalist research-grade observations
+5133816052,2023-09-28,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.562532,98.141448,Perkebunan,Tinggi,61.1,1.96,iNaturalist research-grade observations
+4952811951,2023-12-16,orangutan,"Empus, Langkat",Sumatera Utara,Langkat,3.507287,98.183512,Permukiman,Tinggi,69.8,1.11,iNaturalist research-grade observations
+6469690889,2023-12-24,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.593652,98.171151,Permukiman,Tinggi,69.8,1.36,iNaturalist research-grade observations
+6469946413,2023-12-23,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.502534,98.15458,Permukiman,Tinggi,69.8,1.45,iNaturalist research-grade observations
+6470621508,2023-12-25,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.557082,98.10329,Perkebunan,Tinggi,69.8,2.84,iNaturalist research-grade observations
+5062564626,2022-04-05,orangutan,"Melako Intan, Tebo",Jambi,Tebo,-1.17654,102.209152,Perkebunan,Tinggi,59.4,2.35,iNaturalist research-grade observations
+5828368341,2022-07-28,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.672721,97.670462,Permukiman,Tinggi,70.5,1.49,iNaturalist research-grade observations
+3892635880,2022-08-11,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.420669,98.180909,Permukiman,Tinggi,65.1,0.46,iNaturalist research-grade observations
+4162376325,2022-09-13,orangutan,"Jambo Rambong, Aceh Tamiang",Aceh,Aceh Tamiang,4.263643,97.886833,Perkebunan,Tinggi,51.2,3.16,iNaturalist research-grade observations
+4901745670,2022-09-19,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.563691,98.174474,Permukiman,Tinggi,61.1,1.37,iNaturalist research-grade observations
+5018601086,2022-09-24,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.50993,98.158165,Permukiman,Tinggi,61.1,1.03,
+3985686268,2022-11-11,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.508016,98.168536,Permukiman,Tinggi,69.7,0.23,iNaturalist research-grade observations
+3985742281,2022-11-11,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.580196,98.157345,Permukiman,Tinggi,69.7,0.69,iNaturalist research-grade observations
+3986143259,2022-11-11,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.507021,98.154314,Permukiman,Tinggi,69.7,1.4,iNaturalist research-grade observations
+3994158719,2022-11-19,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.412297,98.178258,Permukiman,Tinggi,64.1,1.42,iNaturalist research-grade observations
+6147167618,2022-11-09,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.452924,98.170108,Perkebunan,Tinggi,64.1,2.91,iNaturalist research-grade observations
+6498359925,2022-11-22,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.485322,98.136912,Perkebunan,Tinggi,64.1,4.09,iNaturalist research-grade observations
+4054878864,2019-01-18,orangutan,"Marpungepintugayo, Gayo Lues",Aceh,Gayo Lues,3.722525,97.619822,Permukiman,Tinggi,63.4,0.59,iNaturalist research-grade observations
+4054893854,2019-01-13,orangutan,"Kutejatisara, Aceh Tenggara",Aceh,Aceh Tenggara,3.646043,97.707447,Permukiman,Tinggi,67.6,1.17,iNaturalist research-grade observations
+4076048732,2019-02-03,orangutan,"Lawepenanggalan, Aceh Tenggara",Aceh,Aceh Tenggara,3.658565,97.729218,Perkebunan,Tinggi,69.7,3.66,iNaturalist research-grade observations
+4063131347,2019-03-25,orangutan,"Perkebunan Bungara, Langkat",Sumatera Utara,Langkat,3.541497,98.180399,Perkebunan,Tinggi,72.1,1.59,iNaturalist research-grade observations
+2294571234,2019-06-14,orangutan,"Lawesembekan, Aceh Tenggara",Aceh,Aceh Tenggara,3.610021,97.765863,Perkebunan,Tinggi,69.5,2.89,iNaturalist research-grade observations
+4606572443,2019-09-16,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.686374,97.66078,Permukiman,Tinggi,72.8,0.78,iNaturalist research-grade observations
+6479738393,2019-12-22,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.570926,98.121087,Perkebunan,Tinggi,69.8,2.62,iNaturalist research-grade observations
+3032075379,2018-01-31,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.090763,97.480137,Hutan,Tinggi,53.7,3.02,iNaturalist research-grade observations
+3031706374,2018-02-10,orangutan,"Lawebulohdidi, Aceh Selatan",Aceh,Aceh Selatan,3.115285,97.425199,Perkebunan,Tinggi,62.8,2.75,iNaturalist research-grade observations
+3032094341,2018-03-14,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.099341,97.430889,Hutan,Tinggi,51.3,2.79,iNaturalist research-grade observations
+4936537402,2018-03-13,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.400606,98.161922,Perkebunan,Tinggi,66.6,2.48,iNaturalist research-grade observations
+1880524519,2018-04-13,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.555577,98.176237,Perkebunan,Tinggi,60.1,1.95,iNaturalist research-grade observations
+1880524558,2018-04-13,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.586425,98.120274,Perkebunan,Tinggi,60.1,3.95,iNaturalist research-grade observations
+1880524586,2018-04-13,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.517143,98.193583,Perkebunan,Tinggi,60.1,1.6,iNaturalist research-grade observations
+1880524604,2018-04-13,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.571398,98.098227,Hutan,Sedang,43.6,4.13,iNaturalist research-grade observations
+3031755438,2018-05-04,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.100101,97.485592,Perkebunan,Tinggi,61.5,3.34,iNaturalist research-grade observations
+3032036421,2018-05-30,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.108823,97.475631,Perkebunan,Tinggi,61.5,2.32,iNaturalist research-grade observations
+5063955441,2018-05-27,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.427482,98.189468,Permukiman,Tinggi,65.7,0.96,iNaturalist research-grade observations
+5087731438,2018-05-26,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.569347,98.195128,Permukiman,Tinggi,70.9,1.24,iNaturalist research-grade observations
+3031682496,2018-06-20,orangutan,"Seuneubokkeuranji, Aceh Selatan",Aceh,Aceh Selatan,3.040004,97.517734,Perkebunan,Tinggi,54.4,4.99,iNaturalist research-grade observations
+3031710411,2018-06-07,orangutan,"Seuneubokkeuranji, Aceh Selatan",Aceh,Aceh Selatan,3.024761,97.504737,Perkebunan,Tinggi,54.4,3.43,iNaturalist research-grade observations
+3031786502,2018-06-05,orangutan,"Seuneubokkeuranji, Aceh Selatan",Aceh,Aceh Selatan,3.036298,97.501445,Perkebunan,Tinggi,54.4,4.76,iNaturalist research-grade observations
+3031918460,2018-06-14,orangutan,"Lawecimanok, Aceh Selatan",Aceh,Aceh Selatan,3.149724,97.423282,Perkebunan,Tinggi,61.8,1.76,iNaturalist research-grade observations
+3032063409,2018-06-14,orangutan,"Lawebulohdidi, Aceh Selatan",Aceh,Aceh Selatan,3.134549,97.427266,Perkebunan,Tinggi,61.8,1.83,iNaturalist research-grade observations
+3032087483,2018-06-11,orangutan,"Kotoindarung, Aceh Selatan",Aceh,Aceh Selatan,3.191454,97.409391,Perkebunan,Tinggi,61.8,1.78,iNaturalist research-grade observations
+3032118475,2018-06-22,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.068915,97.427391,Hutan,Tinggi,55.3,4.89,iNaturalist research-grade observations
+3032121427,2018-06-14,orangutan,"Seuneubokkeuranji, Aceh Selatan",Aceh,Aceh Selatan,3.038191,97.503081,Perkebunan,Tinggi,54.4,4.92,iNaturalist research-grade observations
+3032151458,2018-06-01,orangutan,"Lawecimanok, Aceh Selatan",Aceh,Aceh Selatan,3.156967,97.440565,Perkebunan,Tinggi,61.8,3.71,iNaturalist research-grade observations
+3032155473,2018-06-05,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.073628,97.423653,Hutan,Tinggi,55.3,4.8,iNaturalist research-grade observations
+2860076169,2018-07-20,orangutan,"Empus, Langkat",Sumatera Utara,Langkat,3.500185,98.18554,Permukiman,Tinggi,62.7,0.6,iNaturalist research-grade observations
+3031684438,2018-07-24,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.11707,97.452925,Perkebunan,Tinggi,62.2,1.62,iNaturalist research-grade observations
+3031763438,2018-07-25,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.081252,97.459155,Hutan,Sedang,46.8,2.4,iNaturalist research-grade observations
+5087623889,2018-07-31,orangutan,"Kuningabadi, Aceh Tenggara",Aceh,Aceh Tenggara,3.614432,97.721706,Permukiman,Tinggi,69.7,0.52,iNaturalist research-grade observations
+3031741433,2018-08-16,orangutan,"Jambokeupok, Aceh Selatan",Aceh,Aceh Selatan,3.023196,97.546191,Perkebunan,Tinggi,54.1,4.46,iNaturalist research-grade observations
+3031825411,2018-08-14,orangutan,"Payadapur, Aceh Selatan",Aceh,Aceh Selatan,3.089514,97.402322,Hutan,Tinggi,53.0,2.13,iNaturalist research-grade observations
+3031913425,2018-08-05,orangutan,"Payadapur, Aceh Selatan",Aceh,Aceh Selatan,3.069223,97.418634,Hutan,Tinggi,53.0,4.83,iNaturalist research-grade observations
+3031915510,2018-08-10,orangutan,"Seuneubokkeuranji, Aceh Selatan",Aceh,Aceh Selatan,3.008122,97.486065,Hutan,Tinggi,53.0,3.4,iNaturalist research-grade observations
+4054800854,2018-08-20,orangutan,"Kutelengatsepakat, Gayo Lues",Aceh,Gayo Lues,3.758462,97.642263,Hutan,Tinggi,63.9,2.93,iNaturalist research-grade observations
+4054906793,2018-08-05,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.694526,97.658653,Hutan,Tinggi,61.3,1.66,iNaturalist research-grade observations
+4076403853,2018-08-17,orangutan,"Kutebukitmbakhu, Aceh Tenggara",Aceh,Aceh Tenggara,3.668487,97.706382,Perkebunan,Tinggi,69.2,2.85,iNaturalist research-grade observations
+5063598300,2018-08-24,orangutan,"Kutesukarimbun, Aceh Tenggara",Aceh,Aceh Tenggara,3.672781,97.684216,Hutan,Tinggi,61.3,2.06,iNaturalist research-grade observations
+5087489049,2018-08-29,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.684192,97.662033,Permukiman,Tinggi,61.3,0.62,iNaturalist research-grade observations
+5087559165,2018-08-11,orangutan,"Kutelengatsepakat, Gayo Lues",Aceh,Gayo Lues,3.759256,97.610282,Permukiman,Tinggi,63.9,0.86,iNaturalist research-grade observations
+5087609161,2018-08-24,orangutan,"Benerberpapah, Aceh Tenggara",Aceh,Aceh Tenggara,3.648783,97.745635,Perkebunan,Tinggi,69.2,4.03,iNaturalist research-grade observations
+5087691320,2018-08-20,orangutan,"Kutejatisara, Aceh Tenggara",Aceh,Aceh Tenggara,3.668375,97.722347,Perkebunan,Tinggi,69.2,4.09,iNaturalist research-grade observations
+5108230175,2018-08-17,orangutan,"Kute Leuser, Aceh Tenggara",Aceh,Aceh Tenggara,3.641465,97.686972,Permukiman,Tinggi,61.3,0.69,iNaturalist research-grade observations
+3032044477,2018-09-03,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.084637,97.452655,Hutan,Tinggi,55.2,2.02,iNaturalist research-grade observations
+3032048481,2018-10-26,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.111401,97.495286,Perkebunan,Tinggi,59.3,4.51,iNaturalist research-grade observations
+1944392902,2018-11-09,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.545943,98.118675,Permukiman,Tinggi,69.7,0.97,iNaturalist research-grade observations
+1944392911,2018-11-09,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.478496,98.155001,Perkebunan,Tinggi,64.1,2.89,iNaturalist research-grade observations
+1944392925,2018-11-09,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.529784,98.095889,Hutan,Sedang,43.3,4.02,iNaturalist research-grade observations
+4067284120,2017-02-18,orangutan,"Benerberpapah, Aceh Tenggara",Aceh,Aceh Tenggara,3.65035,97.740742,Perkebunan,Tinggi,69.7,3.82,iNaturalist research-grade observations
+4067299191,2017-02-17,orangutan,"Simpur Jaya, Aceh Tenggara",Aceh,Aceh Tenggara,3.68772,97.614668,Hutan,Tinggi,72.4,3.33,iNaturalist research-grade observations
+4067667136,2017-02-18,orangutan,"Kutelaweaunan, Aceh Tenggara",Aceh,Aceh Tenggara,3.6195,97.653476,Hutan,Tinggi,72.4,4.47,iNaturalist research-grade observations
+2856722674,2017-05-24,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.531881,98.148572,Perkebunan,Tinggi,70.9,1.75,iNaturalist research-grade observations
+3031763311,2017-05-05,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.417375,98.135333,Perkebunan,Tinggi,65.7,3.81,iNaturalist research-grade observations
+3070430241,2017-05-24,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.552223,98.16646,Perkebunan,Tinggi,70.9,2.88,iNaturalist research-grade observations
+3070444744,2017-05-24,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.578181,98.185778,Permukiman,Tinggi,70.9,0.78,iNaturalist research-grade observations
+1640091799,2017-07-17,orangutan,"Panglimelinting, Gayo Lues",Aceh,Gayo Lues,3.977893,97.368772,Permukiman,Sangat Tinggi,81.9,1.5,iNaturalist research-grade observations
+3032128452,2017-07-02,orangutan,"Alurduamas, Aceh Selatan",Aceh,Aceh Selatan,3.01165,97.564455,Perkebunan,Tinggi,54.5,3.21,iNaturalist research-grade observations
+3032129314,2017-08-13,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.501746,98.165367,Permukiman,Tinggi,70.7,0.58,iNaturalist research-grade observations
+3031725382,2017-09-02,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.140692,97.463102,Perkebunan,Tinggi,62.9,4.28,iNaturalist research-grade observations
+3031750364,2017-09-07,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.077434,97.478988,Hutan,Tinggi,55.2,3.81,iNaturalist research-grade observations
+4952466244,2017-09-15,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.575383,98.106713,Perkebunan,Tinggi,61.1,3.79,iNaturalist research-grade observations
+4014816878,2016-01-18,orangutan,"Kutesukarimbun, Aceh Tenggara",Aceh,Aceh Tenggara,3.677303,97.682819,Hutan,Tinggi,71.5,2.4,iNaturalist research-grade observations
+4014883842,2016-01-16,orangutan,"Benerberpapah, Aceh Tenggara",Aceh,Aceh Tenggara,3.620648,97.715947,Permukiman,Tinggi,67.6,0.59,iNaturalist research-grade observations
+5932271143,2016-06-09,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.594888,98.172514,Permukiman,Tinggi,69.1,1.49,iNaturalist research-grade observations
+5932608345,2016-06-09,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.491786,98.130884,Perkebunan,Tinggi,64.7,4.34,iNaturalist research-grade observations
+5932759067,2016-06-09,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.466436,98.158948,Perkebunan,Tinggi,64.7,2.7,iNaturalist research-grade observations
+5087835200,2016-07-27,orangutan,"Kutelaweaunan, Aceh Tenggara",Aceh,Aceh Tenggara,3.621582,97.661312,Hutan,Tinggi,70.5,3.81,iNaturalist research-grade observations
+5087907044,2016-07-27,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.667038,97.654976,Permukiman,Tinggi,70.5,1.45,iNaturalist research-grade observations
+5088042578,2016-07-29,orangutan,"Benerberpapah, Aceh Tenggara",Aceh,Aceh Tenggara,3.614342,97.71543,Permukiman,Tinggi,69.7,1.05,iNaturalist research-grade observations
+3391648702,2016-08-20,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.567149,98.113081,Perkebunan,Tinggi,70.7,2.63,iNaturalist research-grade observations
+5088063294,2016-08-10,orangutan,"Marpunge, Gayo Lues",Aceh,Gayo Lues,3.732365,97.6091,Permukiman,Tinggi,63.9,1.26,iNaturalist research-grade observations
+5088092466,2016-08-19,orangutan,"Benerberpapah, Aceh Tenggara",Aceh,Aceh Tenggara,3.630227,97.721522,Permukiman,Tinggi,69.2,0.91,iNaturalist research-grade observations
+5088097643,2016-08-25,orangutan,"Kutebuntulkendawi, Aceh Tenggara",Aceh,Aceh Tenggara,3.636709,97.701941,Permukiman,Tinggi,69.2,0.3,iNaturalist research-grade observations
+5088114743,2016-08-17,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.699504,97.660054,Hutan,Tinggi,61.3,2.21,iNaturalist research-grade observations
+5088132890,2016-08-03,orangutan,"Darulmakmur, Aceh Tenggara",Aceh,Aceh Tenggara,3.602837,97.694627,Hutan,Tinggi,61.3,3.06,iNaturalist research-grade observations
+2574235650,2016-10-26,orangutan,"Kutesukarimbun, Aceh Tenggara",Aceh,Aceh Tenggara,3.638491,97.642046,Hutan,Tinggi,69.5,4.06,iNaturalist research-grade observations
+2574236575,2016-10-26,orangutan,"Singahmulo, Gayo Lues",Aceh,Gayo Lues,3.775355,97.603153,Hutan,Tinggi,60.5,2.24,iNaturalist research-grade observations
+3947279626,2016-10-22,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.46225,98.153745,Perkebunan,Tinggi,63.7,3.43,iNaturalist research-grade observations
+3961401518,2016-10-01,orangutan,"Pucuklembang, Aceh Selatan",Aceh,Aceh Selatan,3.110597,97.468491,Perkebunan,Tinggi,59.3,1.67,iNaturalist research-grade observations
+3961316555,2016-12-17,orangutan,"Alurduamas, Aceh Selatan",Aceh,Aceh Selatan,3.012282,97.571494,Perkebunan,Tinggi,52.4,3.51,iNaturalist research-grade observations
+1802669986,2015-08-01,orangutan,"Tingkem, Gayo Lues",Aceh,Gayo Lues,3.980432,97.219964,Perkebunan,Tinggi,61.8,3.98,iNaturalist research-grade observations
+5087376917,2015-10-09,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.550906,98.163593,Perkebunan,Tinggi,70.4,2.88,iNaturalist research-grade observations
+3032058574,2014-07-31,orangutan,"Sumber Jaya, Langkat",Sumatera Utara,Langkat,3.520267,98.191623,Permukiman,Tinggi,62.7,1.4,iNaturalist research-grade observations
+5087903061,2014-08-05,orangutan,"Ketambe, Aceh Tenggara",Aceh,Aceh Tenggara,3.690274,97.667174,Permukiman,Tinggi,61.3,1.5,iNaturalist research-grade observations
+5087917290,2014-08-03,orangutan,"Simpur Jaya, Gayo Lues",Aceh,Gayo Lues,3.731428,97.659959,Hutan,Tinggi,63.9,3.66,iNaturalist research-grade observations
+5087940211,2014-08-20,orangutan,"Kuterumahbundar, Gayo Lues",Aceh,Gayo Lues,3.718831,97.637873,Permukiman,Tinggi,63.9,0.86,iNaturalist research-grade observations
+5088007135,2014-08-22,orangutan,"Simpur Jaya, Aceh Tenggara",Aceh,Aceh Tenggara,3.695238,97.640083,Hutan,Tinggi,61.3,1.53,iNaturalist research-grade observations
+5088036083,2014-08-21,orangutan,"Marpunge, Gayo Lues",Aceh,Gayo Lues,3.737078,97.607067,Permukiman,Tinggi,63.9,1.14,iNaturalist research-grade observations
+5840235644,2013-11-05,orangutan,"Gumpanglempuh, Gayo Lues",Aceh,Gayo Lues,3.833745,97.5539,Hutan,Tinggi,66.1,1.57,iNaturalist research-grade observations
+2641580719,2012-03-17,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.594511,98.142359,Perkebunan,Tinggi,72.1,2.51,iNaturalist research-grade observations
+2641583726,2012-03-17,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.417053,98.143529,Perkebunan,Tinggi,66.6,2.91,iNaturalist research-grade observations
+3961125810,2012-04-17,orangutan,"Seimusam, Langkat",Sumatera Utara,Langkat,3.571191,98.189432,Permukiman,Tinggi,60.1,0.59,iNaturalist research-grade observations
+3961196884,2012-04-17,orangutan,"Seimusampembangunan, Langkat",Sumatera Utara,Langkat,3.57939,98.163555,Permukiman,Tinggi,60.1,1.06,iNaturalist research-grade observations
+4442551613,2012-04-17,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.517804,98.099574,Hutan,Sedang,43.6,4.4,iNaturalist research-grade observations
+2814301339,2012-07-24,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.442494,98.180947,Perkebunan,Tinggi,65.7,1.95,iNaturalist research-grade observations
+2814402299,2012-07-24,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.536542,98.141222,Permukiman,Tinggi,62.7,0.83,iNaturalist research-grade observations
+2814404259,2012-07-24,orangutan,"Laudamak, Langkat",Sumatera Utara,Langkat,3.478295,98.156895,Perkebunan,Tinggi,65.7,2.67,iNaturalist research-grade observations
+5892515100,2012-08-28,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.434656,98.15524,Perkebunan,Tinggi,65.1,2.11,iNaturalist research-grade observations
+2981065225,2011-08-22,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.52061,98.138899,Perkebunan,Tinggi,70.7,1.95,iNaturalist research-grade observations
+4153407520,2011-08-11,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.585708,98.144033,Perkebunan,Tinggi,70.7,1.61,iNaturalist research-grade observations
+4153801335,2011-08-12,orangutan,"Kendit, Langkat",Sumatera Utara,Langkat,3.584975,98.151931,Permukiman,Tinggi,70.7,1.12,iNaturalist research-grade observations
+891100586,2010-01-19,orangutan,"Agusen, Gayo Lues",Aceh,Gayo Lues,3.887588,97.371064,Hutan,Sedang,38.0,3.11,iNaturalist research-grade observations
+1305112553,2010-07-06,orangutan,"Laugelugur, Langkat",Sumatera Utara,Langkat,3.428039,98.272851,Permukiman,Tinggi,73.7,1.23,iNaturalist research-grade observations
+1831230208,2010-07-04,orangutan,"Bukit Lawang, Langkat",Sumatera Utara,Langkat,3.552298,98.095896,Hutan,Sedang,44.8,3.51,iNaturalist research-grade observations
+1990602704,2010-10-27,orangutan,"Ujungbandar, Langkat",Sumatera Utara,Langkat,3.446144,98.193652,Perkebunan,Tinggi,63.7,2.73,iNaturalist research-grade observations
+4852375043,2010-11-03,orangutan,"Batujongjong, Langkat",Sumatera Utara,Langkat,3.423826,98.124423,Perkebunan,Tinggi,64.1,4.99,iNaturalist research-grade observations
+4852436581,2010-11-03,orangutan,"Timbangjaya, Langkat",Sumatera Utara,Langkat,3.529647,98.11337,Perkebunan,Tinggi,69.7,2.44,iNaturalist research-grade observations
+4034749319,2006-06-22,orangutan,"Ekan, Gayo Lues",Aceh,Gayo Lues,4.074978,97.570986,Perkebunan,Sedang,49.6,1.74,iNaturalist research-grade observations
+1249285527,2004-08-10,orangutan,"Pungke Jaya, Gayo Lues",Aceh,Gayo Lues,3.889255,97.441995,Hutan,Tinggi,62.7,2.58,iNaturalist research-grade observations
+5027038165,2002-08-27,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.50993,98.158165,Permukiman,Tinggi,70.7,1.03,
+5025100502,1993-06-21,orangutan,"Timbang Lawan, Langkat",Sumatera Utara,Langkat,3.50993,98.158165,Permukiman,Tinggi,69.1,1.03,
+5025725362,1993-06-29,orangutan,"Bukik Cangang Kayu Ramang, Agam",Sumatera Barat,Agam,-0.309483,100.368523,Permukiman,Tinggi,67.6,0.21,
