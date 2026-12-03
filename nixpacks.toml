@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ["php83", "php83Packages.composer", "php83Extensions.zip", "php83Extensions.pdo_mysql", "php83Extensions.mbstring"]
+
+[phases.install]
+cmds = ["composer install --no-dev --optimize-autoloader --no-interaction --no-scripts --ignore-platform-reqs"]
+
+[phases.build]
+cmds = ["echo skip npm build"]
