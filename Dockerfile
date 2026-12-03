@@ -18,4 +18,4 @@ RUN composer install --no-dev --optimize-autoloader --no-interaction --no-script
 
 EXPOSE 8080
 
-CMD php artisan config:clear && php artisan route:clear && php artisan serve --host=0.0.0.0 --port=${PORT:-8080}
+CMD ["sh", "-c", "echo 'Starting Laravel server...' && php artisan config:clear && php artisan route:clear && exec php artisan serve --host=0.0.0.0 --port=${PORT:-8080}"]
